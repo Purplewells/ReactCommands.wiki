@@ -3,7 +3,7 @@ You can run the following commands to generate the project and the structure for
 
 This is a simple, beginner-friendly structure for a React app using Vite. It helps me get started without overcomplicating things. This structure separates components, pages, and other necessary files to make the codebase easy to maintain as you build.
 
-## Steps to Create the Project
+## ⚛️ Steps to Create the Project
 ### 1. Create the Vite React App
 First, create the project with Vite using the following command:
 
