@@ -27,13 +27,16 @@ Create the basic folder structure
 ```
 mkdir -p src/components  src/pages
 ```
+
 ### 5. Create Basic Files for Components and Pages
 Inside the src/ folder, create the following files:
 ```
 touch src/components/Header.jsx src/pages/Home.jsx src/App.jsx src/main.jsx src/index.css
 ```
+
 ### 6. Install Dependencies (Optional)
 If you're planning to use React Router or other libraries, you can install them here:
+
 ```
 npm install react-router-dom
 ```
