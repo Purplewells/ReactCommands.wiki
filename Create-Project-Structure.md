@@ -40,3 +40,7 @@ If you're planning to use React Router or other libraries, you can install them 
 ```
 npm install react-router-dom
 ```
+---
+
+## ⚛️ React + Vite App Startup Flow
+![image](https://github.com/user-attachments/assets/183b3382-13a3-45e4-a9ec-fbe74b28de44)
