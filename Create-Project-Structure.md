@@ -45,7 +45,7 @@ npm install react-router-dom
 
 # ⚛️ React + Vite App Startup Flow
 
-This document explains the step-by-step flow of a React application powered by Vite, from when the browser loads the page to when the React components are displayed on the screen.
+This section explains the step-by-step flow of a React application powered by Vite, from when the browser loads the page to when the React components are displayed on the screen. It intends to support the app developers' knowledge of how the application path works and to support issues discovery and resolution.
 
 ---
 
